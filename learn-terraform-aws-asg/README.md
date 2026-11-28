@@ -1,1 +1,1 @@
-hi
+I have worked on learn-terraform-aws-asg project tutorial. I got learning of load balancer and auto-scaling-group resources means how the configuration.tf file look like of these resources. I have attached the terraform.tfstate file of this project.
