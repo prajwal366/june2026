@@ -1,1 +1,1 @@
-hi
+I have worked on learn-terraform-get-started-aws project tutorial. I understood that the terraform uses the multiple commands to create the resources. we can create multiple resources easily with terraform , just need to add three commands. It includes main.tf,variables.tf,outputs.tf and terraform.tfstate file which store the metadata of resources.
